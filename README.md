@@ -1,81 +1,57 @@
-# Telegram Clone
+# tg_clone
 
-A modern Telegram web client clone built with Next.js 15, React 18, and TailwindCSS.
+Небольшой Telegram-подобный проект/бот на TypeScript.
 
-## Features
+![build](https://img.shields.io/badge/build-pending-lightgrey) ![license](https://img.shields.io/badge/license-MIT-blue)
 
-- Modern and responsive UI design
-- Real-time messaging capabilities
-- QR code authentication
-- Dark/Light theme support
-- Mobile-friendly interface
-- Fast development with Turbopack
+Коротко
+> Проект-реплика/клон Telegram с целью обучения / демонстрации архитектуры. Опиши здесь назначение вашего проекта более подробно.
 
-## Tech Stack
+Быстрый старт
 
-- **Framework:** Next.js 15
-- **Language:** TypeScript
-- **Styling:** TailwindCSS
-- **UI Components:** Custom components with class-variance-authority
-- **Icons:** Lucide React
-- **Code Quality:** Biome (linting and formatting)
-- **Authentication:** QR Code based (using qrcode library)
-- **SMS Integration:** Twilio
+1. Клонировать:
+```bash
+git clone https://github.com/madnessbrainsbl/tg_clone.git
+cd tg_clone
+```
 
-## Getting Started
-
-### Prerequisites
-
-- Node.js (Latest LTS version recommended)
-- npm or bun package manager
-
-### Installation
-
-1. Install dependencies:
+2. Установить зависимости:
 ```bash
 npm install
-# or
-bun install
 ```
 
-2. Set up environment variables:
-   - Copy `.env.example` to `.env.local`
-   - Fill in the required environment variables
-
-3. Run the development server:
+3. Локальная разработка:
 ```bash
 npm run dev
-# or
-bun run dev
+# или, если используется nodemon/ts-node-dev
 ```
 
-
-## Available Scripts
-
-- `npm run dev` - Start development server with Turbopack
-- `npm run build` - Build the application for production
-- `npm run start` - Start production server
-- `npm run lint` - Run linting and type checking
-- `npm run format` - Format code using Biome
-
-## Project Structure
-
-```
-telegram-clone/
-├── src/              # Source files
-├── public/           # Static assets
-├── out/             # Build output
-├── logs/            # Application logs
-└── ...config files
+4. Сборка и запуск:
+```bash
+npm run build
+npm start
 ```
 
+Рекомендуемые скрипты (package.json):
+- "dev" — запуск в режиме разработки (например, ts-node-dev)
+- "build" — tsc
+- "start" — node dist/index.js
+- "lint" — eslint src --ext .ts
+- "format" — prettier --write "src/**/*.{ts,js,json,md}"
+- "test" — jest или vitest
 
-## License
+Структура (рекомендация)
+- src/
+  - index.ts
+  - server/
+  - bot/
+  - services/
+  - controllers/
+  - utils/
+  - tests/
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+Вклад
+Пожалуйста, см. CONTRIBUTING.md для правил вклада.
 
-## Acknowledgments
-
-- Inspired by Telegram Web
-- Built with modern web technologies
-- Special thanks to all contributors 
+Лицензия
+Этот проект лицензирован под MIT — см. файл LICENSE.
